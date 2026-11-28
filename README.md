@@ -1,61 +1,64 @@
-# Ahtesham Latif
+# Hey, I'm Ahtesham Latif 👋
 
-**Backend Developer & AI Engineer**  
-Building practical systems across APIs, databases, cloud infrastructure, and AI agents.
+**Backend systems. AI agents. Real-world software.**
+
+I'm a Business & Information Technology student at the University of the Punjab (IBIT). I build backend systems and AI agents across APIs, databases, cloud platforms, and automation—then test how they behave beyond the happy path.
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-071A21?style=for-the-badge&logo=netlify&logoColor=54D6F0)](https://ahteshamlatif.netlify.app)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-071A21?style=for-the-badge&logo=linkedin&logoColor=54D6F0)](https://linkedin.com/in/ahtesham-latif)
 [![Email](https://img.shields.io/badge/EMAIL-071A21?style=for-the-badge&logo=gmail&logoColor=54D6F0)](mailto:ahteshamlatif22@gmail.com)
 [![Credly](https://img.shields.io/badge/CREDLY-071A21?style=for-the-badge&logo=credly&logoColor=54D6F0)](https://www.credly.com/users/f23ba044-ahtesham-latif)
 
-## Currently
+## What I've Been Working On
 
-- BS in Business & Information Technology at the University of the Punjab
-- Backend AI Engineering Intern at FlyRank AI, working on APIs, PostgreSQL, Docker, authentication, background jobs, and scheduled tasks
-- Building a production-minded portfolio around real systems, not demos
+I completed an AI Engineering internship at **FlyRank AI** (July–September 2026), finishing 10 backend assignments and two capstones. The work moved from layered CRUD APIs and persistent data access to PostgreSQL, Docker, authentication, API integrations, and durable background jobs. The capstone was **SignalLead**, an embeddable widget and lead-capture platform.
 
-## Selected Work
+## Selected Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### [TieBreaker](https://github.com/Ahtesham-Latif/Tie-Breaker-App)
+### [SignalLead — Embeddable Widget Platform](https://github.com/Ahtesham-Latif/flyrank-capstone-widgetplatform-)
 
-A deterministic decision engine that turns A/B questions into structured comparisons, SWOT profiles, and grounded verdicts.
+A containerized platform for creating custom widgets, embedding them on external sites, and processing public lead submissions. Includes origin checks, validation, rate limiting, honeypot protection, and asynchronous webhook notifications.
 
-**React · TypeScript · Node.js · Express · Supabase · Azure AI Foundry**
+`Node.js` `Express` `TypeScript` `PostgreSQL` `Docker` `Nginx` `n8n`
 
-[Live application](https://tie-breaker-v2-avdmcehxfef8caeh.centralus-01.azurewebsites.net/)
+[Watch the demo](https://www.youtube.com/watch?v=xPVfMLXpwUc)
 
 </td>
 <td width="50%" valign="top">
 
-### [MARTA](https://github.com/Ahtesham-Latif/AI_KNOWLEDGE_BUILDER_BACKED_BY_MARTA)
+### [Structured AI Knowledge Builder (MARTA)](https://github.com/Ahtesham-Latif/AI_KNOWLEDGE_BUILDER_BACKED_BY_MARTA)
 
-Transforms a topic into grounded, persona-driven learning modules and downloadable PDF reports.
+Built for Microsoft Agents League 2026. MARTA researches topics and turns them into persona-driven learning modules with linked sources, streaming results, image snapshots, and PDF export.
 
-**React · Node.js · Express · Azure AI Foundry · Puppeteer**
+`React` `TypeScript` `Node.js` `Azure AI Foundry` `Puppeteer` `SSE`
+
+[Watch the demo](https://www.youtube.com/watch?v=XnnfZWsPxfo)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### [Crow Server](https://github.com/Ahtesham-Latif/crow_server)
+### [The TieBreaker](https://github.com/Ahtesham-Latif/Tie-Breaker-App)
 
-A C++17 medical appointment system with doctor and slot management, secure booking flows, TLS support, and SQLite constraints.
+An AI decision engine for comparing options with structured matrices, SWOT profiles, and context-aware verdicts. I deployed it, tested it with around 20 users, and later paused it when my Azure trial ended.
 
-**C++17 · Crow · SQLite · OpenSSL · n8n**
+`Node.js` `TypeScript` `Azure AI Foundry` `Supabase` `SSE`
+
+[Product Hunt](https://www.producthunt.com/products/credible-labs) · [Demo](https://www.linkedin.com/posts/ahtesham-latif_25s-5s-watching-activity-7478183892768792577-REqn)
 
 </td>
 <td width="50%" valign="top">
 
-### [SignalLead](https://github.com/Ahtesham-Latif/flyrank-capstone-widgetplatform-)
+### [C++17 Medical Booking System](https://github.com/Ahtesham-Latif/crow_server)
 
-A multi-tenant widget and lead-capture platform built for embedding into external websites.
+A medical appointment system built around schedule integrity and secure booking. Composite database constraints prevent double-booking; session tokens avoid exposing internal database IDs.
 
-**TypeScript · PostgreSQL · Docker · REST APIs · Background Jobs**
+`C++17` `Crow` `SQLite` `OpenSSL` `n8n`
 
 </td>
 </tr>
@@ -64,50 +67,45 @@ A multi-tenant widget and lead-capture platform built for embedding into externa
 
 ### [Logic Chatbot](https://github.com/Ahtesham-Latif/Logic_Chatbot)
 
-A formal-logic argument checker covering inference, replacement, syllogisms, and step-by-step proof generation.
+Checks formal logic arguments using rules of inference and replacement, categorical syllogisms, and step-by-step proof generation.
 
-**Node.js · Express · OpenRouter**
+`Node.js` `Express` `OpenRouter`
 
-[Live application](https://ahteshamlatiflogicchatbot.vercel.app/)
+[Try it on Vercel](https://ahteshamlatiflogicchatbot.vercel.app/)
 
 </td>
 <td width="50%" valign="top">
 
 ### [Quantium Job Simulation](https://github.com/Ahtesham-Latif/Quantium_job_simulation)
 
-A sales data pipeline and Dash dashboard for analyzing Pink Morsel price-impact data.
+A data pipeline and interactive dashboard for Pink Morsel sales analysis, with regional filters, price-impact markers, and automated Selenium tests.
 
-**Python · Pandas · Dash · Plotly · Selenium**
+`Python` `Pandas` `Dash` `Plotly` `Selenium`
 
 </td>
 </tr>
 </table>
 
-## Stack
+**Also:** [Lloyds Mortgage Calculator](https://github.com/Ahtesham-Latif/LLyods-Banking-Group-lloyds-mortgage-calculator) · [Time Management System IBIT](https://github.com/Ahtesham-Latif/TimeManagementSystemIBIT) · [Backend Engineering Portfolio](https://github.com/Ahtesham-Latif/backend-engineering-portfolio)
 
-```text
-Languages       C++17 · Python · JavaScript · TypeScript · SQL
-Frontend        React · Vite · Tailwind CSS · Framer Motion · Dash
-Backend         Node.js · Express · REST APIs · Authentication · OpenAPI
-Data & Storage  PostgreSQL · SQLite · Supabase · SQL constraints
-AI              Azure AI Foundry · OpenRouter · Bing grounding · Agents
-Infrastructure  Docker · GitHub Actions · Netlify · Azure App Service
-```
+## Tools I Use
 
-## Credentials
+**Languages:** C++17 · TypeScript · JavaScript · Python · SQL  
+**Backend & systems:** Node.js · Express · REST APIs · OpenAPI/Swagger · SSE · background jobs  
+**Data & infrastructure:** PostgreSQL · SQLite · Supabase · Docker · Azure · GitHub Actions  
+**Frontend & AI:** React · Vite · Tailwind CSS · Azure AI Foundry · OpenRouter
 
-- Microsoft — AI Skills Fest 2026; Intro to Generative AI & Agents
-- Anthropic — Claude 101; AI Fluency: Framework and Foundations
-- Google — AI Essentials; Prompting Essentials; AI for Data Analysis
-- Forage — Quantium Software Engineering; Deloitte Data Analytics; DATACOM AI
-- HP LIFE — Data Science & Analytics; Agile Project Management
-- Kaggle — Intro to Programming
+## Certifications & Learning
 
-## Engineering Principles
+- **Microsoft:** [AI Skills Fest 2026](https://www.credly.com/badges/b28f3b32-bd99-4a3b-82c7-5a3ca46c912a/public_url) · [Intro to Generative AI & Agents](https://learn.microsoft.com/api/achievements/share/en-us/AhteshamLatif-8503/NQV2MYUF?sharingId=B0883416F454BD90)
+- **Google:** [AI Essentials Professional Certificate](https://www.coursera.org/account/accomplishments/professional-cert/YPG8YYP8PWWW) · [AI Essentials V1](https://www.credly.com/badges/6d99d0c4-2055-4d50-b188-6cf9ad554515/public_url) · [Prompting Essentials](https://www.credly.com/badges/298ba77d-04c1-4952-8475-452f86048e6f/public_url) · AI for Data Analysis
+- **Anthropic:** Claude 101 · AI Fluency: Framework and Foundations
+- **Forage:** Quantium Software Engineering · Deloitte Data Analytics · DATACOM AI
+- **HP LIFE:** Data Science & Analytics · Agile Project Management
+- **Kaggle:** Intro to Programming
 
-- Make the output contract explicit before adding abstraction
-- Keep state, transactions, and access boundaries understandable
-- Treat retries, validation, and failure paths as core system behavior
-- Deploy and measure the system instead of stopping at local success
+[View my full badge wallet on Credly →](https://www.credly.com/users/f23ba044-ahtesham-latif)
 
-**Contact:** [LinkedIn](https://linkedin.com/in/ahtesham-latif) · [Email](mailto:ahteshamlatif22@gmail.com) · [Portfolio](https://ahteshamlatif.netlify.app)
+---
+
+*Turning subjective dilemmas into objective, fact-driven choices through deterministic software architecture.*
