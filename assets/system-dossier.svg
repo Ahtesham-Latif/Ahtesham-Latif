@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">System dossier: request to response</title>
+  <desc id="desc">A midnight-blue architectural schematic connecting a request through a contract and state to a response, with restrained silver and amber linework.</desc>
+  <defs>
+    <linearGradient id="ground" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0c1119"/>
+      <stop offset="1" stop-color="#111824"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#7d8b9b" stroke-opacity=".09" stroke-width="1"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 8 8" refX="6.5" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0L8 4L0 8" fill="none" stroke="#d7a45d" stroke-width="1.2"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="1198" height="318" rx="14" fill="url(#ground)" stroke="#34404c" stroke-width="1.5"/>
+  <rect x="2" y="2" width="1196" height="316" rx="13" fill="url(#grid)"/>
+  <path d="M44 40h30M44 40v30M1156 280h-30M1156 280v-30" fill="none" stroke="#d7a45d" stroke-opacity=".75" stroke-width="1.5"/>
+  <text x="64" y="63" fill="#d7a45d" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" letter-spacing="2.4">FIELD NOTE  /  SYSTEMS</text>
+  <text x="64" y="145" fill="#e6e9ed" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="35" letter-spacing="1.1">GITHUB IS JUST STORAGE.</text>
+  <text x="64" y="194" fill="#d7a45d" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="35" letter-spacing="1.1">YOU ARE THE SYSTEM.</text>
+  <path d="M64 224H654" stroke="#697686" stroke-opacity=".55"/>
+  <text x="64" y="257" fill="#aeb7c2" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" letter-spacing="1.3">REQUEST  →  CONTRACT  →  STATE  →  RESPONSE</text>
+  <text x="64" y="286" fill="#778391" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" letter-spacing="1.7">BACKEND  /  AI SYSTEMS  /  PRODUCT DISCOVERY</text>
+  <path d="M706 42V278" stroke="#53606f" stroke-opacity=".7"/>
+  <g fill="none" stroke="#aeb7c2" stroke-opacity=".74" stroke-width="1.5">
+    <path d="M766 102H861" marker-end="url(#arrow)"/>
+    <path d="M969 102H1064" marker-end="url(#arrow)"/>
+    <path d="M1110 126V185H1009" marker-end="url(#arrow)"/>
+    <path d="M901 209H800" marker-end="url(#arrow)"/>
+    <path d="M766 185V126" marker-end="url(#arrow)"/>
+  </g>
+  <g fill="#111a25" stroke="#7e8b99" stroke-width="1.2">
+    <rect x="752" y="80" width="112" height="44" rx="5"/>
+    <rect x="864" y="80" width="112" height="44" rx="5"/>
+    <rect x="1064" y="80" width="92" height="44" rx="5"/>
+    <rect x="900" y="185" width="112" height="44" rx="5"/>
+    <rect x="752" y="163" width="112" height="44" rx="5"/>
+  </g>
+  <g fill="#e6e9ed" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" letter-spacing="1.1" text-anchor="middle">
+    <text x="808" y="107">REQUEST</text>
+    <text x="920" y="107">CONTRACT</text>
+    <text x="1110" y="107">STATE</text>
+    <text x="956" y="212">RESPONSE</text>
+    <text x="808" y="190">FAILURE</text>
+  </g>
+  <g fill="#d7a45d">
+    <circle cx="766" cy="102" r="3"/>
+    <circle cx="1110" cy="102" r="3"/>
+    <circle cx="956" cy="207" r="3"/>
+  </g>
+  <text x="752" y="258" fill="#778391" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" letter-spacing="1.2">OBSERVE THE BOUNDARIES</text>
+</svg>
