@@ -1,115 +1,81 @@
-# Hey, I'm Ahtesham Latif 👋
+<p align="center">
+  <img src="assets/system-dossier.svg" alt="Midnight-blue systems schematic: GitHub is just storage; you are the system. Request, contract, state, response, and failure paths." />
+</p>
 
-**Backend developer. AI builder. Former U-19 cricketer; current edge-case hunter.**
+# Ahtesham Latif
 
-I'm studying Business & IT at the University of the Punjab (IBIT). I don't just learn stacks — I deploy them: from C++ medical systems to AI apps with real users. I like software that does what it says on the tin, and APIs that don't fall apart the moment somebody gets creative with the input.
+**Backend & AI systems · BBIT student · Lahore, Pakistan**
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-071A21?style=for-the-badge&logo=netlify&logoColor=54D6F0)](https://ahteshamlatif.netlify.app)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-071A21?style=for-the-badge&logo=linkedin&logoColor=54D6F0)](https://linkedin.com/in/ahtesham-latif)
-[![Email](https://img.shields.io/badge/EMAIL-071A21?style=for-the-badge&logo=gmail&logoColor=54D6F0)](mailto:ahteshamlatif22@gmail.com)
-[![Credly](https://img.shields.io/badge/CREDLY-071A21?style=for-the-badge&logo=credly&logoColor=54D6F0)](https://www.credly.com/users/f23ba044-ahtesham-latif)
+I build around the part between request and response: what a system accepts, what it trusts, and what it does when a dependency lets it down. My aim is practical backend engineering and AI applications—not AI for its own sake.
 
-## Recently
+[Portfolio](https://ahteshamlatif.netlify.app) · [LinkedIn](https://linkedin.com/in/ahtesham-latif) · [Résumé](https://ahteshamlatif.netlify.app/Ahtesham_Latif_CV.pdf) · [Email](mailto:ahteshamlatif22@gmail.com)
 
-From July to September 2026, I was an AI Engineering Intern at **FlyRank AI**. I completed 10 backend assignments and two capstones, working my way from CRUD APIs to PostgreSQL, Docker, auth, and background jobs. The final capstone was **SignalLead** — a widget platform where the tricky question was: what should an API trust when its form can be embedded on anyone's website?
+> **GitHub is just storage. You are the system.**
 
-## Things I've Built
+## How I Think About Systems
 
-<table>
-<tr>
-<td width="50%" valign="top">
+Start with the boundaries. Validate input before side effects. Give APIs and AI outputs an explicit contract. Put data invariants where the data lives. Keep optional work—like notifications—out of the critical response path. Those choices show up in the systems below: a public widget, a knowledge agent, a decision app, and a booking service.
 
-### [SignalLead — Embeddable Widget Platform](https://github.com/Ahtesham-Latif/flyrank-capstone-widgetplatform-)
+## Selected Systems
 
-Create a widget, drop one script tag into a website, and collect leads. I added origin checks, validation, rate limits, honeypot traps, and webhook notifications — because a public form will eventually meet a bot having a very productive day.
+### 01 / SignalLead — embeddable lead-capture platform
 
-`Node.js` `Express` `TypeScript` `PostgreSQL` `Docker` `Nginx` `n8n`
+A widget can run on a site its backend does not control. SignalLead lets an owner create a form, embed it with one script tag, and collect submissions in a tenant-isolated service. I handled that boundary with origin checks, Zod validation, IP rate limits, a honeypot, Geo-IP fallbacks, and asynchronous n8n notifications; Docker Compose connects the Node API, PostgreSQL, Nginx, and React dashboard.
 
-[Watch the demo](https://www.youtube.com/watch?v=xPVfMLXpwUc)
+`Node.js` · `Express` · `TypeScript` · `PostgreSQL` · `Docker Compose` · `Nginx` · `n8n`
 
-</td>
-<td width="50%" valign="top">
+[Repository](https://github.com/Ahtesham-Latif/flyrank-capstone-widgetplatform-) · [Architecture walkthrough](https://www.youtube.com/watch?v=xPVfMLXpwUc)
 
-### [MARTA — AI Knowledge Builder](https://github.com/Ahtesham-Latif/AI_KNOWLEDGE_BUILDER_BACKED_BY_MARTA)
+### 02 / MARTA — structured AI Knowledge Builder
 
-I wanted the result to be more useful than another wall of chat text. MARTA researches a topic, links its sources, then builds persona-based learning modules you can stream, snapshot, or export as a PDF. Built for Microsoft Agents League 2026.
+A topic should become something a person can learn from, not another wall of chat text. MARTA uses an Azure AI Foundry agent with Bing grounding to produce persona-based, source-linked learning modules. The app streams partial JSON over SSE, validates the structure, and exports the finished dashboard through Puppeteer.
 
-`React` `TypeScript` `Node.js` `Azure AI Foundry` `Puppeteer` `SSE`
+`Azure AI Foundry` · `Bing grounding` · `React` · `TypeScript` · `Node.js` · `SSE` · `Puppeteer`
 
-[Watch the demo](https://www.youtube.com/watch?v=XnnfZWsPxfo)
+Built for Microsoft Agents League 2026. [Repository](https://github.com/Ahtesham-Latif/AI_KNOWLEDGE_BUILDER_BACKED_BY_MARTA) · [Demo](https://www.youtube.com/watch?v=XnnfZWsPxfo)
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+### 03 / The TieBreaker — AI decision app
 
-### [The TieBreaker](https://github.com/Ahtesham-Latif/Tie-Breaker-App)
+For an “A or B?” decision, it returns comparison matrices, SWOT profiles, and a context-aware verdict. I built a streaming backend around Azure AI Foundry, persisted saved decisions with Supabase, and deployed the app for early users. The public Azure deployment is offline now; the code and demo post remain available.
 
-For the classic “A or B?” spiral: structured comparisons, SWOT profiles, and a verdict with context. I deployed it and tested it with around 20 users. Then my Azure trial ended, so the app is paused — apparently cloud bills are also a form of decision intelligence.
+`Node.js` · `TypeScript` · `Azure AI Foundry` · `Supabase` · `SSE` · `GitHub Actions`
 
-`Node.js` `TypeScript` `Azure AI Foundry` `Supabase` `SSE`
+[Repository](https://github.com/Ahtesham-Latif/Tie-Breaker-App) · [Demo post](https://www.linkedin.com/posts/ahtesham-latif_25s-5s-watching-activity-7478183892768792577-REqn)
 
-[Product Hunt](https://www.producthunt.com/products/credible-labs) · [Demo](https://www.linkedin.com/posts/ahtesham-latif_25s-5s-watching-activity-7478183892768792577-REqn)
+### 04 / C++17 medical appointment system
 
-</td>
-<td width="50%" valign="top">
+Concurrent bookings should not be able to claim the same slot. A composite SQLite uniqueness constraint enforces that invariant; session-based navigation keeps database IDs out of URLs, while HTTPS and background n8n webhooks handle transport and notifications.
 
-### [C++17 Medical Booking System](https://github.com/Ahtesham-Latif/crow_server)
+`C++17` · `Crow` · `SQLite` · `OpenSSL` · `n8n`
 
-A booking system where “two people got the same slot” should not be a possible outcome. Composite database constraints guard against double-booking; session tokens keep internal database IDs out of the URL.
+[Repository](https://github.com/Ahtesham-Latif/crow_server)
 
-`C++17` `Crow` `SQLite` `OpenSSL` `n8n`
+## Technical Toolkit
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+- **Backend & APIs:** Node.js, Express, C++17/Crow, REST, SSE, OpenAPI/Swagger, webhooks
+- **AI & agents:** Azure AI Foundry, grounded search, structured output, agent workflows
+- **Data:** PostgreSQL, SQLite, Supabase
+- **Cloud & security:** Azure App Service, Docker Compose, GitHub Actions, TLS/OpenSSL, origin validation, rate limiting
+- **Frontend & integration:** React, TypeScript, Vite, Tailwind CSS, Puppeteer, n8n
 
-### [Logic Chatbot](https://github.com/Ahtesham-Latif/Logic_Chatbot)
+## Search Is Part of the Product
 
-A chatbot that has to show its working: checks inference rules, categorical syllogisms, and generates step-by-step proofs. No “trust me, the answer is valid” shortcut.
+A useful product still has to be found. I care about technical SEO and the path from search result to a page that answers the user's question. My portfolio uses canonical and social metadata, Person JSON-LD, a sitemap, `robots.txt`, and `llms.txt`—discoverability treated as part of the build, not a last-minute badge.
 
-`Node.js` `Express` `OpenRouter`
+## Beyond the Code
 
-[Try it on Vercel](https://ahteshamlatiflogicchatbot.vercel.app/)
+I'm studying for a **BBIT** at the Institute of Business & Information Technology, University of the Punjab. Before that, I studied **ICS at Government College University, Lahore**.
 
-</td>
-<td width="50%" valign="top">
+I completed the **McKinsey.org Forward 10-week program** ([verified badge](https://www.credly.com/badges/50d9c184-bd68-45e5-8961-1c1b48f0b1c0/public_url)) and earned the **Google AI Essentials Professional Certificate** ([Coursera credential](https://www.coursera.org/account/accomplishments/professional-cert/YPG8YYP8PWWW)). These are learning credentials, not employment at McKinsey.
 
-### [Quantium Job Simulation](https://github.com/Ahtesham-Latif/Quantium_job_simulation)
+Before software, I played regional U-19 cricket: **one regional-level match appearance**. That is the whole stat line; the discipline stuck around longer than the scorecard.
 
-Takes scattered Pink Morsel sales files and turns them into a regional dashboard for exploring price impact — with Selenium tests to make sure the dashboard keeps behaving.
+## Current Direction
 
-`Python` `Pandas` `Dash` `Plotly` `Selenium`
-
-</td>
-</tr>
-</table>
-
-**More projects:** [Lloyds Mortgage Calculator](https://github.com/Ahtesham-Latif/LLyods-Banking-Group-lloyds-mortgage-calculator) · [Time Management System IBIT](https://github.com/Ahtesham-Latif/TimeManagementSystemIBIT) · [Backend Engineering Portfolio](https://github.com/Ahtesham-Latif/backend-engineering-portfolio)
-
-## My Usual Toolkit
-
-**Languages:** C++17 · TypeScript · JavaScript · Python · SQL  
-**Backend:** Node.js · Express · REST APIs · OpenAPI/Swagger · SSE · background jobs  
-**Data & infrastructure:** PostgreSQL · SQLite · Supabase · Docker · Azure · GitHub Actions  
-**Frontend & AI:** React · Vite · Tailwind CSS · Azure AI Foundry · OpenRouter
-
-## A Few Things I've Learned Along the Way
-
-- **Microsoft:** [AI Skills Fest 2026](https://www.credly.com/badges/b28f3b32-bd99-4a3b-82c7-5a3ca46c912a/public_url) · [Intro to Generative AI & Agents](https://learn.microsoft.com/api/achievements/share/en-us/AhteshamLatif-8503/NQV2MYUF?sharingId=B0883416F454BD90)
-- **Google:** [AI Essentials Professional Certificate](https://www.coursera.org/account/accomplishments/professional-cert/YPG8YYP8PWWW) · [AI Essentials V1](https://www.credly.com/badges/6d99d0c4-2055-4d50-b188-6cf9ad554515/public_url) · [Prompting Essentials](https://www.credly.com/badges/298ba77d-04c1-4952-8475-452f86048e6f/public_url) · AI for Data Analysis
-- **Anthropic:** Claude 101 · AI Fluency: Framework and Foundations
-- **Forage:** Quantium Software Engineering · Deloitte Data Analytics · DATACOM AI
-- **HP LIFE:** Data Science & Analytics · Agile Project Management
-- **Kaggle:** Intro to Programming
-
-[Full badge wallet on Credly →](https://www.credly.com/users/f23ba044-ahtesham-latif)
-
-## Outside the Terminal
-
-Before software, I played U-19 regional cricket. Still working on the same basics: prepare well, keep your head when things get messy, and don't blame the equipment.
+Grounded AI workflows, dependable backend architecture, and the product decisions that help useful software reach the right people. I want AI features to behave like part of a system—with defined inputs, useful outputs, and deliberate failure paths.
 
 ---
 
-[Portfolio](https://ahteshamlatif.netlify.app) · [LinkedIn](https://linkedin.com/in/ahtesham-latif) · [Say hello](mailto:ahteshamlatif22@gmail.com)
+[Portfolio](https://ahteshamlatif.netlify.app) · [LinkedIn](https://linkedin.com/in/ahtesham-latif) · [Credly](https://www.credly.com/users/f23ba044-ahtesham-latif) · [Say hello](mailto:ahteshamlatif22@gmail.com)
+
+*I care about the bit after `git push`: whether it works for someone.*
