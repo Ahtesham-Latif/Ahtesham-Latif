@@ -1,79 +1,73 @@
-<p align="center">
-  <img src="assets/system-dossier.svg" alt="Midnight-blue systems schematic: GitHub is just storage; you are the system. Request, contract, state, response, and failure paths." />
-</p>
-
 # Ahtesham Latif
 
-**Backend & AI systems · BBIT student · Lahore, Pakistan**
+**Backend & AI systems · Practical AI applications · BBIT student · Lahore, Pakistan**
 
-I build around the part between request and response: what a system accepts, what it trusts, and what it does when a dependency lets it down. My aim is practical backend engineering and AI applications—not AI for its own sake.
+I like the parts of software that don't fit in a screenshot: the request you reject, the database rule that prevents two bookings, the AI response you don't trust until its shape is checked. I build backends and practical AI applications around those details.
+
+![Blueprint showing a request passing through validation and data or an AI agent to a response, with a separate failure-handling path.](assets/system-dossier.svg)
 
 [Portfolio](https://ahteshamlatif.netlify.app) · [LinkedIn](https://linkedin.com/in/ahtesham-latif) · [Résumé](https://ahteshamlatif.netlify.app/Ahtesham_Latif_CV.pdf) · [Email](mailto:ahteshamlatif22@gmail.com)
 
-## How I Think About Systems
+## A few systems, and the decisions inside them
 
-Start with the boundaries. Validate input before side effects. Give APIs and AI outputs an explicit contract. Put data invariants where the data lives. Keep optional work—like notifications—out of the critical response path. Those choices show up in the systems below: a public widget, a knowledge agent, a decision app, and a booking service.
+### SignalLead — an embeddable lead-capture platform
 
-## Selected Systems
+Built as my FlyRank AI backend capstone. A widget can be embedded on a website the API doesn't control, so submissions cross an untrusted boundary. SignalLead checks origins, validates payloads with Zod, rate-limits requests, catches bots with a honeypot, falls back between Geo-IP providers, and sends n8n notifications outside the response path.
 
-### 01 / SignalLead — embeddable lead-capture platform
+`Node.js` · `Express` · `TypeScript` · `PostgreSQL` · `Docker Compose` · `Nginx`
 
-A widget can run on a site its backend does not control. SignalLead lets an owner create a form, embed it with one script tag, and collect submissions in a tenant-isolated service. I handled that boundary with origin checks, Zod validation, IP rate limits, a honeypot, Geo-IP fallbacks, and asynchronous n8n notifications; Docker Compose connects the Node API, PostgreSQL, Nginx, and React dashboard.
+[Code](https://github.com/Ahtesham-Latif/flyrank-capstone-widgetplatform-) · [Walkthrough](https://www.youtube.com/watch?v=xPVfMLXpwUc)
 
-`Node.js` · `Express` · `TypeScript` · `PostgreSQL` · `Docker Compose` · `Nginx` · `n8n`
+### MARTA — structured AI Knowledge Builder
 
-[Repository](https://github.com/Ahtesham-Latif/flyrank-capstone-widgetplatform-) · [Architecture walkthrough](https://www.youtube.com/watch?v=xPVfMLXpwUc)
-
-### 02 / MARTA — structured AI Knowledge Builder
-
-A topic should become something a person can learn from, not another wall of chat text. MARTA uses an Azure AI Foundry agent with Bing grounding to produce persona-based, source-linked learning modules. The app streams partial JSON over SSE, validates the structure, and exports the finished dashboard through Puppeteer.
+A topic goes in; a source-linked learning artifact comes out. The Azure AI Foundry agent grounds research with Bing, returns structured content for different personas, streams partial JSON over SSE, and exports a PDF through Puppeteer. I wanted the interface to show usable knowledge as it arrives—not a spinner followed by a wall of text.
 
 `Azure AI Foundry` · `Bing grounding` · `React` · `TypeScript` · `Node.js` · `SSE` · `Puppeteer`
 
-Built for Microsoft Agents League 2026. [Repository](https://github.com/Ahtesham-Latif/AI_KNOWLEDGE_BUILDER_BACKED_BY_MARTA) · [Demo](https://www.youtube.com/watch?v=XnnfZWsPxfo)
+Built for Microsoft Agents League 2026. [Code](https://github.com/Ahtesham-Latif/AI_KNOWLEDGE_BUILDER_BACKED_BY_MARTA) · [Demo](https://www.youtube.com/watch?v=XnnfZWsPxfo)
 
-### 03 / The TieBreaker — AI decision app
+### The TieBreaker — an AI decision app
 
-For an “A or B?” decision, it returns comparison matrices, SWOT profiles, and a context-aware verdict. I built a streaming backend around Azure AI Foundry, persisted saved decisions with Supabase, and deployed the app for early users. The public Azure deployment is offline now; the code and demo post remain available.
+Turns an “A or B?” question into comparison matrices, SWOT profiles, and a contextual verdict. I connected Azure AI Foundry to a streaming backend and used Supabase to keep past decisions. I deployed it and tested it with around 20 users; its public Azure deployment is now offline.
 
-`Node.js` · `TypeScript` · `Azure AI Foundry` · `Supabase` · `SSE` · `GitHub Actions`
+`Node.js` · `TypeScript` · `Azure AI Foundry` · `Supabase` · `SSE`
 
-[Repository](https://github.com/Ahtesham-Latif/Tie-Breaker-App) · [Demo post](https://www.linkedin.com/posts/ahtesham-latif_25s-5s-watching-activity-7478183892768792577-REqn)
+[Code](https://github.com/Ahtesham-Latif/Tie-Breaker-App) · [Demo post](https://www.linkedin.com/posts/ahtesham-latif_25s-5s-watching-activity-7478183892768792577-REqn)
 
-### 04 / C++17 medical appointment system
+### Medical appointment booking in C++17
 
-Concurrent bookings should not be able to claim the same slot. A composite SQLite uniqueness constraint enforces that invariant; session-based navigation keeps database IDs out of URLs, while HTTPS and background n8n webhooks handle transport and notifications.
+A booking form is not enough to prevent a race. A composite SQLite uniqueness constraint protects each doctor/slot/date combination; session-based navigation keeps database IDs out of URLs, and n8n notifications run asynchronously after booking or cancellation.
 
 `C++17` · `Crow` · `SQLite` · `OpenSSL` · `n8n`
 
-[Repository](https://github.com/Ahtesham-Latif/crow_server)
+[Code](https://github.com/Ahtesham-Latif/crow_server)
 
-## Technical Toolkit
+## How I approach the work
 
-- **Backend & APIs:** Node.js, Express, C++17/Crow, REST, SSE, OpenAPI/Swagger, webhooks
-- **AI & agents:** Azure AI Foundry, grounded search, structured output, agent workflows
-- **Data:** PostgreSQL, SQLite, Supabase
-- **Cloud & security:** Azure App Service, Docker Compose, GitHub Actions, TLS/OpenSSL, origin validation, rate limiting
-- **Frontend & integration:** React, TypeScript, Vite, Tailwind CSS, Puppeteer, n8n
+Define the API contract before the UI depends on it. Treat external input and model output as untrusted. Keep important invariants close to the data. Know what happens when an upstream service fails. These are not rules on a poster; they're decisions I had to make in the projects above.
 
-## Search Is Part of the Product
+## The toolkit
 
-A useful product still has to be found. I care about technical SEO and the path from search result to a page that answers the user's question. My portfolio uses canonical and social metadata, Person JSON-LD, a sitemap, `robots.txt`, and `llms.txt`—discoverability treated as part of the build, not a last-minute badge.
+**Backend & APIs** — Node.js, Express, C++/Crow, REST, OpenAPI, SSE, webhooks  
+**AI & agents** — Azure AI Foundry, grounded search, structured outputs, agent workflows  
+**Data** — PostgreSQL, SQLite, Supabase  
+**Cloud & security** — Azure App Service, Docker Compose, GitHub Actions, TLS/OpenSSL, origin validation, rate limiting  
+**Frontend & integration** — React, TypeScript, Vite, Tailwind CSS, Puppeteer, n8n
 
-## Beyond the Code
+## Search, product, and the person using it
 
-I'm studying for a **BBIT** at the Institute of Business & Information Technology, University of the Punjab. Before that, I studied **ICS at Government College University, Lahore**.
+A product can work perfectly and still be hard to find. I care about that last mile: how search visibility, useful content, and product decisions bring the right person to the right solution. My own portfolio uses canonical and social metadata, Person JSON-LD, a sitemap, `robots.txt`, and `llms.txt`.
 
-I completed the **McKinsey.org Forward 10-week program** ([verified badge](https://www.credly.com/badges/50d9c184-bd68-45e5-8961-1c1b48f0b1c0/public_url)) and earned the **Google AI Essentials Professional Certificate** ([Coursera credential](https://www.coursera.org/account/accomplishments/professional-cert/YPG8YYP8PWWW)). These are learning credentials, not employment at McKinsey.
+## Outside the code
 
-Before software, I played regional U-19 cricket: **one regional-level match appearance**. That is the whole stat line; the discipline stuck around longer than the scorecard.
+I'm studying **BBIT** at the Institute of Business & Information Technology, University of the Punjab; before that, I studied **ICS at Government College University, Lahore**. I completed the **McKinsey.org Forward 10-week program** ([verified badge](https://www.credly.com/badges/50d9c184-bd68-45e5-8961-1c1b48f0b1c0/public_url)) and earned the **Google AI Essentials Professional Certificate** ([Coursera credential](https://www.coursera.org/account/accomplishments/professional-cert/YPG8YYP8PWWW)). I played regional U-19 cricket, with one regional-level match appearance.
 
-## Current Direction
+## What I'm working toward
 
-Grounded AI workflows, dependable backend architecture, and the product decisions that help useful software reach the right people. I want AI features to behave like part of a system—with defined inputs, useful outputs, and deliberate failure paths.
+Backend architecture for AI systems that are grounded, integrated into useful products, and honest about failure—not just impressive in a demo. I'm also learning how technical SEO and product thinking affect whether those systems get discovered and used.
 
----
+## Contact
 
-[Portfolio](https://ahteshamlatif.netlify.app) · [LinkedIn](https://linkedin.com/in/ahtesham-latif) · [Credly](https://www.credly.com/users/f23ba044-ahtesham-latif) · [Say hello](mailto:ahteshamlatif22@gmail.com)
+[Portfolio](https://ahteshamlatif.netlify.app) · [LinkedIn](https://linkedin.com/in/ahtesham-latif) · [Email](mailto:ahteshamlatif22@gmail.com) · [Credly](https://www.credly.com/users/f23ba044-ahtesham-latif)
 
-*I care about the bit after `git push`: whether it works for someone.*
+> **GitHub is just storage. You are the system.**
