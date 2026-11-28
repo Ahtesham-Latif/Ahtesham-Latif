@@ -2,9 +2,11 @@
 
 **BBIT student at the University of the Punjab · Building toward backend engineering and practical AI systems · Lahore, Pakistan**
 
-I build backends and AI-powered products, and I’m learning how to make them useful beyond a demo: reliable data flows, thoughtful integrations, and experiences people can actually find and use.
+I build backend services and AI-powered products with real-world constraints in view: validated data paths, non-blocking integrations, and how useful products get discovered.
 
 [Portfolio](https://ahteshamlatif.netlify.app) · [LinkedIn](https://linkedin.com/in/ahtesham-latif) · [Résumé](https://ahteshamlatif.netlify.app/Ahtesham_Latif_CV.pdf) · [Email](mailto:ahteshamlatif22@gmail.com)
+
+**Core stack:** TypeScript · Node.js · PostgreSQL · C++17 · Azure AI Foundry · Docker
 
 ![Midnight-blue system map showing a request passing through validation and data or an agent to a response, with a separate reject, fallback, and report path.](assets/system-dossier.svg)
 
@@ -12,13 +14,13 @@ I build backends and AI-powered products, and I’m learning how to make them us
 
 ### [SignalLead — embeddable lead capture](https://github.com/Ahtesham-Latif/flyrank-capstone-widgetplatform-)
 
-A widget platform for collecting leads from websites the backend does not control. The submission path handles widget origin configuration, validates required fields with Zod, applies per-IP limits and a honeypot, then stores accepted data before starting optional webhook delivery in the background. That keeps the visitor’s response separate from an external integration.
+A widget platform for collecting leads from websites the backend does not control. The submission path handles widget origin configuration, validates required fields with Zod, applies a honeypot, and stores accepted data before starting optional webhook delivery in the background. Public submissions are limited to **5 per IP per 15 minutes**—an abuse guardrail, not a load-test result.
 
 `Node.js` · `Express` · `PostgreSQL` · `Docker Compose` · [Walkthrough](https://www.youtube.com/watch?v=xPVfMLXpwUc)
 
 ### [MARTA — AI Knowledge Builder](https://github.com/Ahtesham-Latif/AI_KNOWLEDGE_BUILDER_BACKED_BY_MARTA)
 
-Turns a topic into structured learning material with sources. The backend streams Azure AI Foundry output over SSE; the client parses partial JSON as it arrives so the interface can build the response incrementally instead of waiting for one large block. The project also generates server-rendered PDFs.
+Turns a topic into structured learning material with sources. The backend streams Azure AI Foundry output over SSE; the client parses partial JSON as it arrives so the interface can build the response incrementally instead of waiting for one large block. The endpoint caps topics at **1,000 words** and checks for required response fields. The project also generates server-rendered PDFs.
 
 `Azure AI Foundry` · `TypeScript` · `React` · `SSE` · `Puppeteer` · [Demo](https://www.youtube.com/watch?v=XnnfZWsPxfo)
 
@@ -42,4 +44,4 @@ My SEO experience and business studies shape the questions I bring to product wo
 
 ## A little more context
 
-Studying **BBIT** at the **Institute of Business & Information Technology, University of the Punjab**; earlier studied **ICS at Government College University, Lahore**. I completed the **Google AI Essentials Professional Certificate** ([credential](https://www.coursera.org/account/accomplishments/professional-cert/YPG8YYP8PWWW)) and the **McKinsey.org Forward 10-week program** ([badge](https://www.credly.com/badges/50d9c184-bd68-45e5-8961-1c1b48f0b1c0/public_url)). Outside software, I played regional U-19 cricket, including one regional-level match appearance.
+Studying **BBIT** at the **Institute of Business & Information Technology, University of the Punjab**; earlier studied **ICS at Government College University, Lahore**. I completed the **[Google AI Essentials Professional Certificate](https://www.coursera.org/account/accomplishments/professional-cert/YPG8YYP8PWWW)** and the **[McKinsey.org Forward 10-week program](https://www.credly.com/badges/50d9c184-bd68-45e5-8961-1c1b48f0b1c0/public_url)**. Outside software, I played regional U-19 cricket.
