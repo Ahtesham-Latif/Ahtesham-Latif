@@ -10,8 +10,6 @@ I build around the part between request and response: what a system accepts, wha
 
 [Portfolio](https://ahteshamlatif.netlify.app) · [LinkedIn](https://linkedin.com/in/ahtesham-latif) · [Résumé](https://ahteshamlatif.netlify.app/Ahtesham_Latif_CV.pdf) · [Email](mailto:ahteshamlatif22@gmail.com)
 
-> **GitHub is just storage. You are the system.**
-
 ## How I Think About Systems
 
 Start with the boundaries. Validate input before side effects. Give APIs and AI outputs an explicit contract. Put data invariants where the data lives. Keep optional work—like notifications—out of the critical response path. Those choices show up in the systems below: a public widget, a knowledge agent, a decision app, and a booking service.
