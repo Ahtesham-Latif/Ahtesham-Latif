@@ -1,73 +1,45 @@
 # Ahtesham Latif
 
-**Backend & AI systems · Practical AI applications · BBIT student · Lahore, Pakistan**
+**BBIT student at the University of the Punjab · Building toward backend engineering and practical AI systems · Lahore, Pakistan**
 
-I like the parts of software that don't fit in a screenshot: the request you reject, the database rule that prevents two bookings, the AI response you don't trust until its shape is checked. I build backends and practical AI applications around those details.
-
-![Blueprint showing a request passing through validation and data or an AI agent to a response, with a separate failure-handling path.](assets/system-dossier.svg)
+I build backends and AI-powered products, and I’m learning how to make them useful beyond a demo: reliable data flows, thoughtful integrations, and experiences people can actually find and use.
 
 [Portfolio](https://ahteshamlatif.netlify.app) · [LinkedIn](https://linkedin.com/in/ahtesham-latif) · [Résumé](https://ahteshamlatif.netlify.app/Ahtesham_Latif_CV.pdf) · [Email](mailto:ahteshamlatif22@gmail.com)
 
-## A few systems, and the decisions inside them
+![Midnight-blue system map showing a request passing through validation and data or an agent to a response, with a separate reject, fallback, and report path.](assets/system-dossier.svg)
 
-### SignalLead — an embeddable lead-capture platform
+## Selected work
 
-Built during my AI Engineering internship at **FlyRank AI** (July–September 2026). A widget can be embedded on a website the API doesn't control, so submissions cross an untrusted boundary. SignalLead checks origins, validates payloads with Zod, rate-limits requests, catches bots with a honeypot, falls back between Geo-IP providers, and sends n8n notifications outside the response path.
+### [SignalLead — embeddable lead capture](https://github.com/Ahtesham-Latif/flyrank-capstone-widgetplatform-)
 
-`Node.js` · `Express` · `TypeScript` · `PostgreSQL` · `Docker Compose` · `Nginx`
+A widget platform for collecting leads from websites the backend does not control. The submission path handles widget origin configuration, validates required fields with Zod, applies per-IP limits and a honeypot, then stores accepted data before starting optional webhook delivery in the background. That keeps the visitor’s response separate from an external integration.
 
-[Code](https://github.com/Ahtesham-Latif/flyrank-capstone-widgetplatform-) · [Walkthrough](https://www.youtube.com/watch?v=xPVfMLXpwUc)
+`Node.js` · `Express` · `PostgreSQL` · `Docker Compose` · [Walkthrough](https://www.youtube.com/watch?v=xPVfMLXpwUc)
 
-### MARTA — structured AI Knowledge Builder
+### [MARTA — AI Knowledge Builder](https://github.com/Ahtesham-Latif/AI_KNOWLEDGE_BUILDER_BACKED_BY_MARTA)
 
-A topic goes in; a source-linked learning artifact comes out. The Azure AI Foundry agent grounds research with Bing, returns structured content for different personas, streams partial JSON over SSE, and exports a PDF through Puppeteer. I wanted the interface to show usable knowledge as it arrives—not a spinner followed by a wall of text.
+Turns a topic into structured learning material with sources. The backend streams Azure AI Foundry output over SSE; the client parses partial JSON as it arrives so the interface can build the response incrementally instead of waiting for one large block. The project also generates server-rendered PDFs.
 
-`Azure AI Foundry` · `Bing grounding` · `React` · `TypeScript` · `Node.js` · `SSE` · `Puppeteer`
+`Azure AI Foundry` · `TypeScript` · `React` · `SSE` · `Puppeteer` · [Demo](https://www.youtube.com/watch?v=XnnfZWsPxfo)
 
-Built for Microsoft Agents League 2026. [Code](https://github.com/Ahtesham-Latif/AI_KNOWLEDGE_BUILDER_BACKED_BY_MARTA) · [Demo](https://www.youtube.com/watch?v=XnnfZWsPxfo)
+### [The TieBreaker — AI decision support](https://github.com/Ahtesham-Latif/Tie-Breaker-App)
 
-### The TieBreaker — an AI decision app
+Explores an “A or B?” question through comparison, pros and cons, SWOT, or a verdict. The API streams model output and reshapes it for the client; Supabase stores decision history as structured data. The public Azure deployment is currently offline, as noted in the project repository.
 
-Turns an “A or B?” question into comparison matrices, SWOT profiles, and a contextual verdict. I connected Azure AI Foundry to a streaming backend and used Supabase to keep past decisions. I deployed it and tested it with around 20 users; its public Azure deployment is now offline.
+`Azure AI Foundry` · `Node.js` · `TypeScript` · `Supabase` · `SSE`
 
-`Node.js` · `TypeScript` · `Azure AI Foundry` · `Supabase` · `SSE`
+### [Medical appointment booking in C++](https://github.com/Ahtesham-Latif/crow_server)
 
-[Code](https://github.com/Ahtesham-Latif/Tie-Breaker-App) · [Demo post](https://www.linkedin.com/posts/ahtesham-latif_25s-5s-watching-activity-7478183892768792577-REqn)
-
-### Medical appointment booking in C++17
-
-A booking form is not enough to prevent a race. A composite SQLite uniqueness constraint protects each doctor/slot/date combination; session-based navigation keeps database IDs out of URLs, and n8n notifications run asynchronously after booking or cancellation.
+A Crow and SQLite scheduling app. The booking flow checks slot availability, uses server-side session context for follow-up actions rather than putting record IDs in URLs, and dispatches n8n notifications on a background thread so notification work does not hold up the response.
 
 `C++17` · `Crow` · `SQLite` · `OpenSSL` · `n8n`
 
-[Code](https://github.com/Ahtesham-Latif/crow_server)
+## How I approach systems
 
-## How I approach the work
+The interesting work often happens at handoffs: validate visitor input before saving it, turn a stream of model text into data a UI can consume, and keep integrations from blocking the main response. I also try to distinguish responsiveness from reliability: a fire-and-forget webhook makes a request quicker, but without a durable queue it is not a delivery guarantee.
 
-Define the API contract before the UI depends on it. Treat external input and model output as untrusted. Keep important invariants close to the data. Know what happens when an upstream service fails. These are not rules on a poster; they're decisions I had to make in the projects above.
+My SEO experience and business studies shape the questions I bring to product work: who needs this, what problem does it solve, and how will the right people discover it? I want to build backend and AI systems with those practical constraints in view.
 
-## The toolkit
+## A little more context
 
-**Backend & APIs** — Node.js, Express, C++/Crow, REST, OpenAPI, SSE, webhooks  
-**AI & agents** — Azure AI Foundry, grounded search, structured outputs, agent workflows  
-**Data** — PostgreSQL, SQLite, Supabase  
-**Cloud & security** — Azure App Service, Docker Compose, GitHub Actions, TLS/OpenSSL, origin validation, rate limiting  
-**Frontend & integration** — React, TypeScript, Vite, Tailwind CSS, Puppeteer, n8n
-
-## Search, product, and the person using it
-
-A product can work perfectly and still be hard to find. I care about that last mile: how search visibility, useful content, and product decisions bring the right person to the right solution. My own portfolio uses canonical and social metadata, Person JSON-LD, a sitemap, `robots.txt`, and `llms.txt`.
-
-## Outside the code
-
-I'm studying **BBIT** at the Institute of Business & Information Technology, University of the Punjab; before that, I studied **ICS at Government College University, Lahore**. I completed the **McKinsey.org Forward 10-week program** ([verified badge](https://www.credly.com/badges/50d9c184-bd68-45e5-8961-1c1b48f0b1c0/public_url)) and earned the **Google AI Essentials Professional Certificate** ([Coursera credential](https://www.coursera.org/account/accomplishments/professional-cert/YPG8YYP8PWWW)). I played regional U-19 cricket, with one regional-level match appearance.
-
-## What I'm working toward
-
-Backend architecture for AI systems that are grounded, integrated into useful products, and honest about failure—not just impressive in a demo. I'm also learning how technical SEO and product thinking affect whether those systems get discovered and used.
-
-## Contact
-
-[Portfolio](https://ahteshamlatif.netlify.app) · [LinkedIn](https://linkedin.com/in/ahtesham-latif) · [Email](mailto:ahteshamlatif22@gmail.com) · [Credly](https://www.credly.com/users/f23ba044-ahtesham-latif)
-
-> **GitHub is just storage. You are the system.**
+Studying **BBIT** at the **Institute of Business & Information Technology, University of the Punjab**; earlier studied **ICS at Government College University, Lahore**. I completed the **Google AI Essentials Professional Certificate** ([credential](https://www.coursera.org/account/accomplishments/professional-cert/YPG8YYP8PWWW)) and the **McKinsey.org Forward 10-week program** ([badge](https://www.credly.com/badges/50d9c184-bd68-45e5-8961-1c1b48f0b1c0/public_url)). Outside software, I played regional U-19 cricket, including one regional-level match appearance.
