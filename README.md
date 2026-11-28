@@ -12,7 +12,7 @@ I like the parts of software that don't fit in a screenshot: the request you rej
 
 ### SignalLead — an embeddable lead-capture platform
 
-Built as my FlyRank AI backend capstone. A widget can be embedded on a website the API doesn't control, so submissions cross an untrusted boundary. SignalLead checks origins, validates payloads with Zod, rate-limits requests, catches bots with a honeypot, falls back between Geo-IP providers, and sends n8n notifications outside the response path.
+Built during my AI Engineering internship at **FlyRank AI** (July–September 2026). A widget can be embedded on a website the API doesn't control, so submissions cross an untrusted boundary. SignalLead checks origins, validates payloads with Zod, rate-limits requests, catches bots with a honeypot, falls back between Geo-IP providers, and sends n8n notifications outside the response path.
 
 `Node.js` · `Express` · `TypeScript` · `PostgreSQL` · `Docker Compose` · `Nginx`
 
